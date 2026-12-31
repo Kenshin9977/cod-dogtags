@@ -2,45 +2,45 @@
 
 40 names. [All games](../../README.md)
 
-| Name in the game | Code names | Language |
-|---|---|---|
-| Airfield | `mp_airfield` | English |
-| Asylum | `mp_asylum` | English |
-| Battery | `mp_drum` | English |
-| Blood & Iron | `see2` | English |
-| Blowtorch & Corkscrew | `oki2` | English |
-| Breach | `mp_bgate` | English |
-| Breaking Point | `oki3` | English |
-| Burn 'em Out | `pel1a` | English |
-| Castle | `mp_castle` | English |
-| Cliffside | `mp_shrine` | English |
-| Courtyard | `mp_courtyard` | English |
-| Der Riese | `nazi_zombie_factory` | English |
-| Docks | `mp_docks` | English |
-| Dome | `mp_dome` | English |
-| Downfall | `ber3b`, `mp_downfall` | English |
-| Eviction | `ber2` | English |
-| Hangar | `mp_hangar` | English |
-| Hard Landing | `pel2` | English |
-| Heart of the Reich | `ber3` | English |
-| Knee Deep | `mp_kneedeep` | English |
-| Kwai | `mp_kwai` | English |
-| Little Resistance | `pel1` | English |
-| Makin | `mp_makin` | English |
-| Makin Day | `mp_makin_day` | English |
-| Nacht der Untoten | `nazi_zombie_prototype` | English |
-| Nightfire | `mp_nachtfeuer` | English |
-| Outskirts | `mp_outskirts` | English |
-| Relentless | `pel1b` | English |
-| Revolution | `mp_vodka` | English |
-| Ring of Steel | `ber1` | English |
-| Roundhouse | `mp_roundhouse` | English |
-| Seelow | `mp_seelow` | English |
-| Semper Fi | `mak` | English |
-| Shi No Numa | `nazi_zombie_sumpf` | English |
-| Stalingrad | `mp_stalingrad` | English |
-| Station | `mp_subway` | English |
-| Their Land, Their Blood | `see1` | English |
-| Upheaval | `mp_suburban` | English |
-| Vendetta | `sniper` | English |
-| Zombie Verrückt | `nazi_zombie_asylum` | English |
+| Name in the game | Code names |
+|---|---|
+| Airfield | `mp_airfield` |
+| Asylum | `mp_asylum` |
+| Battery | `mp_drum` |
+| Blood & Iron | `see2` |
+| Blowtorch & Corkscrew | `oki2` |
+| Breach | `mp_bgate` |
+| Breaking Point | `oki3` |
+| Burn 'em Out | `pel1a` |
+| Castle | `mp_castle` |
+| Cliffside | `mp_shrine` |
+| Courtyard | `mp_courtyard` |
+| Der Riese | `nazi_zombie_factory` |
+| Docks | `mp_docks` |
+| Dome | `mp_dome` |
+| Downfall | `ber3b`, `mp_downfall` |
+| Eviction | `ber2` |
+| Hangar | `mp_hangar` |
+| Hard Landing | `pel2` |
+| Heart of the Reich | `ber3` |
+| Knee Deep | `mp_kneedeep` |
+| Kwai | `mp_kwai` |
+| Little Resistance | `pel1` |
+| Makin | `mp_makin` |
+| Makin Day | `mp_makin_day` |
+| Nacht der Untoten | `nazi_zombie_prototype` |
+| Nightfire | `mp_nachtfeuer` |
+| Outskirts | `mp_outskirts` |
+| Relentless | `pel1b` |
+| Revolution | `mp_vodka` |
+| Ring of Steel | `ber1` |
+| Roundhouse | `mp_roundhouse` |
+| Seelow | `mp_seelow` |
+| Semper Fi | `mak` |
+| Shi No Numa | `nazi_zombie_sumpf` |
+| Stalingrad | `mp_stalingrad` |
+| Station | `mp_subway` |
+| Their Land, Their Blood | `see1` |
+| Upheaval | `mp_suburban` |
+| Vendetta | `sniper` |
+| Zombie Verrückt | `nazi_zombie_asylum` |

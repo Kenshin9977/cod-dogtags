@@ -2,74 +2,74 @@
 
 69 names. [All games](../../README.md)
 
-| Name in the game | Code names | Language |
-|---|---|---|
-| Abyss | `mp_sat_sm_abyss` | English |
-| Ascent | `mp_sat_freerun` | English |
-| Ashes of the Damned | `zm_sat_firefly` | English |
-| Astra Malorum | `zm_sat_ruby` | English |
-| Avalon | `mp_sat_lm_avalon_ob` | English |
-| Beacon | `mp_sat_beacon` | English |
-| Blackheart | `mp_sat_sm_blackheart` | English |
-| Bloodstead | `mp_sat_homestead_halloween` | English |
-| Cliff Town | `mp_sat_rm_socotra2` | English |
-| Colossus | `mp_sat_karma` | English |
-| Cortex | `mp_sat_cortex` | English |
-| Den | `mp_sat_den` | English |
-| Descent | `mp_sat_freerun_2` | English |
-| Dig | `mp_sat_ava_rm_dig` | English |
-| Exposure | `mp_sat_volt` | English |
-| Express | `mp_sat_rm_express` | English |
-| Fate | `mp_sat_enigma` | English |
-| Firing Range | `mp_sat_co_rm_firingrange2` | English |
-| Flagship | `mp_sat_shipyard` | English |
-| Frequency | `mp_sat_rm_frenetic` | English |
-| Fringe | `mp_sat_co_rm_veiled` | English |
-| Gridlock | `mp_sat_rm_gridlock` | English |
-| Grind | `mp_sat_co_rm_grind` | English |
-| GRWM | `mp_sat_sm_chamber` | English |
-| Hacienda | `mp_sat_co_rm_hacienda_alt` | English |
-| Hijacked | `mp_sat_rm_hijacked` | English |
-| Homestead | `mp_sat_homestead` | English |
-| Imprint | `mp_sat_whiteout` | English |
-| Inferno | `mp_sat_sur_castle` | English |
-| Jubilee | `mp_sat_rift` | English |
-| Kowakujō | `zm_sat_hornet` | English |
-| Launch | `mp_sat_rm_cosmodrome` | English |
-| Liminal | `mp_sat_sm_liminal` | English |
-| Lost | `mp_sat_sur_lighthouse` | English |
-| Meltdown | `mp_sat_rm_meltdown` | English |
-| Mission: Edge | `mp_sat_ava_hightown_skr` | English |
-| Mission: Peak | `mp_sat_ava_clifftown_skr` | English |
-| Mission: Tide | `mp_sat_ava_fort_skr` | English |
-| Mission: Trident | `mp_sat_ava_shipyard_skr` | English |
-| Nexus | `mp_sat_sm_zero` | English |
-| Nuketown 2025 | `mp_sat_rm_nt2025` | English |
-| Odysseus | `mp_sat_odysseus` | English |
-| Onsen | `mp_sat_sm_onsen` | English |
-| Papaback in Black | `zm_sat_ztron4` | English |
-| Paradox Junction | `zm_sat_mantis` | English |
-| Paranoia | `mp_sat_sm_hospital` | English |
-| Plaza | `mp_sat_rm_nightclub` | English |
-| Primetime | `mp_sat_buzzkill` | English |
-| Quantum | `mp_sat_coolant` | English |
-| Raid | `mp_sat_rm_raid` | English |
-| Retrieval | `mp_sat_frontier` | English |
-| Rex Infernus | `zm_sat_scarab` | English |
-| Roadkill | `mp_sat_sur_115` | English |
-| Sake | `mp_sat_barrel` | English |
-| Scar | `mp_sat_scar` | English |
-| Slums | `mp_sat_rm_slums` | English |
-| Stakeout | `mp_sat_co_sm_flat` | English |
-| Standoff | `mp_sat_rm_village` | English |
-| Summit | `mp_sat_rm_mountain` | English |
-| The Forge | `mp_sat_the_forge` | English |
-| Torment | `mp_sat_flushed` | English |
-| Torque | `mp_sat_sm_freeway` | English |
-| Toshin | `mp_sat_roji` | English |
-| Totenreich | `zm_sat_locust` | English |
-| Turbo Tilt | `mp_sat_tilted` | English |
-| Utopia | `mp_sat_synapse` | English |
-| Vertigo | `mp_sat_rm_vertigo` | English |
-| Yakei | `mp_sat_sm_sora` | English |
-| Zenith | `mp_sat_sm_nexus` | English |
+| Name in the game | Code names |
+|---|---|
+| Abyss | `mp_sat_sm_abyss` |
+| Ascent | `mp_sat_freerun` |
+| Ashes of the Damned | `zm_sat_firefly` |
+| Astra Malorum | `zm_sat_ruby` |
+| Avalon | `mp_sat_lm_avalon_ob` |
+| Beacon | `mp_sat_beacon` |
+| Blackheart | `mp_sat_sm_blackheart` |
+| Bloodstead | `mp_sat_homestead_halloween` |
+| Cliff Town | `mp_sat_rm_socotra2` |
+| Colossus | `mp_sat_karma` |
+| Cortex | `mp_sat_cortex` |
+| Den | `mp_sat_den` |
+| Descent | `mp_sat_freerun_2` |
+| Dig | `mp_sat_ava_rm_dig` |
+| Exposure | `mp_sat_volt` |
+| Express | `mp_sat_rm_express` |
+| Fate | `mp_sat_enigma` |
+| Firing Range | `mp_sat_co_rm_firingrange2` |
+| Flagship | `mp_sat_shipyard` |
+| Frequency | `mp_sat_rm_frenetic` |
+| Fringe | `mp_sat_co_rm_veiled` |
+| Gridlock | `mp_sat_rm_gridlock` |
+| Grind | `mp_sat_co_rm_grind` |
+| GRWM | `mp_sat_sm_chamber` |
+| Hacienda | `mp_sat_co_rm_hacienda_alt` |
+| Hijacked | `mp_sat_rm_hijacked` |
+| Homestead | `mp_sat_homestead` |
+| Imprint | `mp_sat_whiteout` |
+| Inferno | `mp_sat_sur_castle` |
+| Jubilee | `mp_sat_rift` |
+| Kowakujō | `zm_sat_hornet` |
+| Launch | `mp_sat_rm_cosmodrome` |
+| Liminal | `mp_sat_sm_liminal` |
+| Lost | `mp_sat_sur_lighthouse` |
+| Meltdown | `mp_sat_rm_meltdown` |
+| Mission: Edge | `mp_sat_ava_hightown_skr` |
+| Mission: Peak | `mp_sat_ava_clifftown_skr` |
+| Mission: Tide | `mp_sat_ava_fort_skr` |
+| Mission: Trident | `mp_sat_ava_shipyard_skr` |
+| Nexus | `mp_sat_sm_zero` |
+| Nuketown 2025 | `mp_sat_rm_nt2025` |
+| Odysseus | `mp_sat_odysseus` |
+| Onsen | `mp_sat_sm_onsen` |
+| Papaback in Black | `zm_sat_ztron4` |
+| Paradox Junction | `zm_sat_mantis` |
+| Paranoia | `mp_sat_sm_hospital` |
+| Plaza | `mp_sat_rm_nightclub` |
+| Primetime | `mp_sat_buzzkill` |
+| Quantum | `mp_sat_coolant` |
+| Raid | `mp_sat_rm_raid` |
+| Retrieval | `mp_sat_frontier` |
+| Rex Infernus | `zm_sat_scarab` |
+| Roadkill | `mp_sat_sur_115` |
+| Sake | `mp_sat_barrel` |
+| Scar | `mp_sat_scar` |
+| Slums | `mp_sat_rm_slums` |
+| Stakeout | `mp_sat_co_sm_flat` |
+| Standoff | `mp_sat_rm_village` |
+| Summit | `mp_sat_rm_mountain` |
+| The Forge | `mp_sat_the_forge` |
+| Torment | `mp_sat_flushed` |
+| Torque | `mp_sat_sm_freeway` |
+| Toshin | `mp_sat_roji` |
+| Totenreich | `zm_sat_locust` |
+| Turbo Tilt | `mp_sat_tilted` |
+| Utopia | `mp_sat_synapse` |
+| Vertigo | `mp_sat_rm_vertigo` |
+| Yakei | `mp_sat_sm_sora` |
+| Zenith | `mp_sat_sm_nexus` |

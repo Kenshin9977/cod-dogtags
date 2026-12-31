@@ -2,54 +2,54 @@
 
 49 names. [All games](../../README.md)
 
-| Name in the game | Code names | Language |
-|---|---|---|
-| Babylon | `mp_t10_sm_babylon` | English |
-| Barrage | `mp_t10_firebase` | English |
-| Blitz | `mp_t10_sm_blitz` | English |
-| Bounty | `mp_t10_fallout` | English |
-| Bullet | `mp_t10_sm_bullet` | English |
-| Citadelle des Morts | `zm_t10_bloodstone` | English |
-| Dealership | `mp_t10_dealership` | English |
-| Derelict | `mp_t10_traingraveyard` | English |
-| Eclipse | `mp_t10_sm_eclipse` | English |
-| Exchange | `mp_t10_sm_exchange` | English |
-| Extraction | `mp_t10_extraction` | English |
-| Firing Range | `mp_t10_rm_firingrange2` | English |
-| Fringe | `mp_t10_rm_veiled` | English |
-| Fugitive | `mp_t10_fugitive` | English |
-| Gala | `mp_t10_sm_capital` | English |
-| Gravity | `mp_t10_gravity` | English |
-| Grind | `mp_t10_rm_grind` | English |
-| Hacienda | `mp_t10_rm_hacienda_alt` | English |
-| Haven | `mp_t10_spa_town` | English |
-| Heirloom | `mp_t10_sm_heirloom` | English |
-| Hideout | `mp_t10_hideout` | English |
-| Jackpot | `mp_t10_casino_strike` | English |
-| Liberty Falls | `zm_t10_garnet` | English |
-| Lowtown | `mp_t10_canals` | English |
-| Mothball | `mp_t10_sm_mothball` | English |
-| Nomad | `mp_t10_sm_nomad` | English |
-| Nuketown | `mp_t10_nuketown` | English |
-| Outrun | `mp_t10_charter` | English |
-| Payback | `mp_t10_safehouse` | English |
-| Pit | `mp_t10_sm_vorkuta_mine` | English |
-| Protocol | `mp_t10_island`, `mp_t10_trainingcourse` | English |
-| Racket | `mp_t10_sm_reserve` | English |
-| Reckoning | `zm_t10_jade` | English |
-| Red Card | `mp_t10_redcard` | English |
-| Rewind | `mp_t10_stripmall` | English |
-| Rig | `mp_t10_outback` | English |
-| Runway | `mp_t10_runway` | English |
-| SCUD | `mp_t10_radar` | English |
-| Shattered Veil | `zm_t10_topaz` | English |
-| Shutdown | `mp_t10_shutdown` | English |
-| Signal | `mp_t10_sm_numbers_station` | English |
-| Skyline | `mp_t10_penthouse` | English |
-| Stakeout | `mp_t10_sm_flat` | English |
-| Subsonic | `mp_t10_stealth` | English |
-| Terminus | `zm_t10_quartz` | English |
-| The Tomb | `zm_t10_opal` | English |
-| Vault | `mp_t10_pillage` | English |
-| Vorkuta | `mp_t10_vorkuta` | English |
-| World Motor Dynasty (W.M.D.) | `mp_t10_rm_russianbase_rm` | English |
+| Name in the game | Code names |
+|---|---|
+| Babylon | `mp_t10_sm_babylon` |
+| Barrage | `mp_t10_firebase` |
+| Blitz | `mp_t10_sm_blitz` |
+| Bounty | `mp_t10_fallout` |
+| Bullet | `mp_t10_sm_bullet` |
+| Citadelle des Morts | `zm_t10_bloodstone` |
+| Dealership | `mp_t10_dealership` |
+| Derelict | `mp_t10_traingraveyard` |
+| Eclipse | `mp_t10_sm_eclipse` |
+| Exchange | `mp_t10_sm_exchange` |
+| Extraction | `mp_t10_extraction` |
+| Firing Range | `mp_t10_rm_firingrange2` |
+| Fringe | `mp_t10_rm_veiled` |
+| Fugitive | `mp_t10_fugitive` |
+| Gala | `mp_t10_sm_capital` |
+| Gravity | `mp_t10_gravity` |
+| Grind | `mp_t10_rm_grind` |
+| Hacienda | `mp_t10_rm_hacienda_alt` |
+| Haven | `mp_t10_spa_town` |
+| Heirloom | `mp_t10_sm_heirloom` |
+| Hideout | `mp_t10_hideout` |
+| Jackpot | `mp_t10_casino_strike` |
+| Liberty Falls | `zm_t10_garnet` |
+| Lowtown | `mp_t10_canals` |
+| Mothball | `mp_t10_sm_mothball` |
+| Nomad | `mp_t10_sm_nomad` |
+| Nuketown | `mp_t10_nuketown` |
+| Outrun | `mp_t10_charter` |
+| Payback | `mp_t10_safehouse` |
+| Pit | `mp_t10_sm_vorkuta_mine` |
+| Protocol | `mp_t10_island`, `mp_t10_trainingcourse` |
+| Racket | `mp_t10_sm_reserve` |
+| Reckoning | `zm_t10_jade` |
+| Red Card | `mp_t10_redcard` |
+| Rewind | `mp_t10_stripmall` |
+| Rig | `mp_t10_outback` |
+| Runway | `mp_t10_runway` |
+| SCUD | `mp_t10_radar` |
+| Shattered Veil | `zm_t10_topaz` |
+| Shutdown | `mp_t10_shutdown` |
+| Signal | `mp_t10_sm_numbers_station` |
+| Skyline | `mp_t10_penthouse` |
+| Stakeout | `mp_t10_sm_flat` |
+| Subsonic | `mp_t10_stealth` |
+| Terminus | `zm_t10_quartz` |
+| The Tomb | `zm_t10_opal` |
+| Vault | `mp_t10_pillage` |
+| Vorkuta | `mp_t10_vorkuta` |
+| World Motor Dynasty (W.M.D.) | `mp_t10_rm_russianbase_rm` |

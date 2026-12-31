@@ -2,61 +2,61 @@
 
 56 names. [All games](../../README.md)
 
-| Name in the game | Code names | Language |
-|---|---|---|
-| Acceptable Losses | `so_sabotage_cliffhanger` | English |
-| Afghan | `mp_afghan` | English |
-| Armor Piercing | `so_takeover_oilrig` | English |
-| Big Brother | `so_chopper_invasion` | English |
-| Body Count | `so_killspree_invasion` | English |
-| Bomb Squad | `so_defuse_favela_escape` | English |
-| Breach & Clear | `so_showers_gulag` | English |
-| Cliffhanger | `cliffhanger` | English |
-| Contingency | `contingency` | English |
-| Derail | `mp_derail` | English |
-| Endgame | `af_chase` | English |
-| Estate | `mp_estate` | English |
-| Estate Takedown | `so_takeover_estate` | English |
-| Evasion | `so_forest_contingency` | English |
-| Exodus | `arcadia` | English |
-| Favela | `mp_favela` | English |
-| Hidden | `so_hidden_so_ghillies` | English |
-| High Explosive | `so_juggernauts_favela` | English |
-| Highrise | `mp_highrise` | English |
-| Homeland Security | `so_defense_invasion` | English |
-| Invasion | `mp_invasion` | English |
-| Just Like Old Times | `af_caves` | English |
-| Karachi | `mp_checkpoint` | English |
-| Loose Ends | `estate` | English |
-| No Russian | `airport` | English |
-| O Cristo Redentor | `so_killspree_favela` | English |
-| Of Their Own Accord | `dcburning` | English |
-| Overwatch | `so_ac130_co_hunted` | English |
-| Quarry | `mp_quarry` | English |
-| Race | `so_snowrace1_cliffhanger` | English |
-| Rundown | `mp_rundown` | English |
-| Rust | `mp_rust` | English |
-| S.S.D.D. | `trainer` | English |
-| Scrapyard | `mp_boneyard` | English |
-| Second Sun | `dcemp` | English |
-| Skidrow | `mp_nightshift` | English |
-| Snatch & Grab | `so_intel_boneyard` | English |
-| Sniper Fi | `so_rooftop_contingency` | English |
-| Sub Base | `mp_subbase` | English |
-| Suspension | `so_crossing_so_bridge` | English |
-| Takedown | `favela` | English |
-| Team Player | `roadkill` | English |
-| Terminal | `mp_terminal`, `so_escape_airport` | English |
-| The Enemy of My Enemy | `boneyard` | English |
-| The Gulag | `gulag` | English |
-| The Hornet's Nest | `favela_escape` | English |
-| The Only Easy Day... Was Yesterday | `oilrig` | English |
-| The Pit | `so_killspree_trainer` | English |
-| Time Trial | `so_snowrace2_cliffhanger` | English |
-| Underpass | `mp_underpass` | English |
-| Wardriving | `so_download_arcadia` | English |
-| Wasteland | `mp_brecourt` | English |
-| Wetwork | `so_assault_oilrig` | English |
-| Whiskey Hotel | `dc_whitehouse` | English |
-| Wolverines! | `invasion` | English |
-| Wreckage | `so_demo_so_bridge` | English |
+| Name in the game | Code names |
+|---|---|
+| Acceptable Losses | `so_sabotage_cliffhanger` |
+| Afghan | `mp_afghan` |
+| Armor Piercing | `so_takeover_oilrig` |
+| Big Brother | `so_chopper_invasion` |
+| Body Count | `so_killspree_invasion` |
+| Bomb Squad | `so_defuse_favela_escape` |
+| Breach & Clear | `so_showers_gulag` |
+| Cliffhanger | `cliffhanger` |
+| Contingency | `contingency` |
+| Derail | `mp_derail` |
+| Endgame | `af_chase` |
+| Estate | `mp_estate` |
+| Estate Takedown | `so_takeover_estate` |
+| Evasion | `so_forest_contingency` |
+| Exodus | `arcadia` |
+| Favela | `mp_favela` |
+| Hidden | `so_hidden_so_ghillies` |
+| High Explosive | `so_juggernauts_favela` |
+| Highrise | `mp_highrise` |
+| Homeland Security | `so_defense_invasion` |
+| Invasion | `mp_invasion` |
+| Just Like Old Times | `af_caves` |
+| Karachi | `mp_checkpoint` |
+| Loose Ends | `estate` |
+| No Russian | `airport` |
+| O Cristo Redentor | `so_killspree_favela` |
+| Of Their Own Accord | `dcburning` |
+| Overwatch | `so_ac130_co_hunted` |
+| Quarry | `mp_quarry` |
+| Race | `so_snowrace1_cliffhanger` |
+| Rundown | `mp_rundown` |
+| Rust | `mp_rust` |
+| S.S.D.D. | `trainer` |
+| Scrapyard | `mp_boneyard` |
+| Second Sun | `dcemp` |
+| Skidrow | `mp_nightshift` |
+| Snatch & Grab | `so_intel_boneyard` |
+| Sniper Fi | `so_rooftop_contingency` |
+| Sub Base | `mp_subbase` |
+| Suspension | `so_crossing_so_bridge` |
+| Takedown | `favela` |
+| Team Player | `roadkill` |
+| Terminal | `mp_terminal`, `so_escape_airport` |
+| The Enemy of My Enemy | `boneyard` |
+| The Gulag | `gulag` |
+| The Hornet's Nest | `favela_escape` |
+| The Only Easy Day... Was Yesterday | `oilrig` |
+| The Pit | `so_killspree_trainer` |
+| Time Trial | `so_snowrace2_cliffhanger` |
+| Underpass | `mp_underpass` |
+| Wardriving | `so_download_arcadia` |
+| Wasteland | `mp_brecourt` |
+| Wetwork | `so_assault_oilrig` |
+| Whiskey Hotel | `dc_whitehouse` |
+| Wolverines! | `invasion` |
+| Wreckage | `so_demo_so_bridge` |
