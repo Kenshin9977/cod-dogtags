@@ -1,6 +1,6 @@
 # Modern Warfare 4 / Warzone: camos
 
-152 names. [All games](../../README.md)
+154 names. [All games](../../README.md)
 
 | Name in the game | Code names |
 |---|---|
@@ -87,6 +87,7 @@
 | Military Camo 8 | `rex_camo_base_a_10` |
 | Minnesota ROKKR | `cer_camo_special_cdlrok` |
 | Minnesota Rokkr | `camo_cdl_09` |
+| Minnesota RØKKR 2024 | `jup_camo_rankedf` |
 | Moonlit Pearl | `sat_camo_incentive_evergreen_02` |
 | Night Snow | `rex_camo_base_a_07` |
 | Off Grid | `rex_camo_base_g_04` |
@@ -140,6 +141,7 @@
 | Surface Flow | `rex_veh_camo_022` |
 | Techland | `rex_veh_camo_011` |
 | Tectonic | `rex_camo_base_b_08` |
+| The Hundreds™ | `jup_camo_specialh` |
 | The Hunter | `rex_veh_camo_020` |
 | Thicket | `rex_camo_base_e_04` |
 | Thunderhead | `rex_camo_base_i_05` |

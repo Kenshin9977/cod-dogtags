@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "game": "cod1",
+ "title": "Call of Duty",
+ "weapons": [
+  {"name": "30cal", "codes": ["30cal"]},
+  {"name": "BAR", "codes": ["bar"]},
+  {"name": "Bren LMG", "codes": ["bren"]},
+  {"name": "Colt .45", "codes": ["colt", "colt45"]},
+  {"name": "FG42", "codes": ["fg42"]},
+  {"name": "Kar98k", "codes": ["kar98", "kar98k", "kar98mp"]},
+  {"name": "Lee-Enfield", "codes": ["enfield"]},
+  {"name": "Luger", "codes": ["luger"]},
+  {"name": "M1 Garand", "codes": ["m1garand", "m1garandfov"]},
+  {"name": "M1A1 Carbine", "codes": ["m1carbine"]},
+  {"name": "Mosin-Nagant", "codes": ["mosin_nagant", "mosinnagant"]},
+  {"name": "MP40", "codes": ["mp40"]},
+  {"name": "MP44", "codes": ["mp44"]},
+  {"name": "Panzerfaust 60", "codes": ["panzerfaust"]},
+  {"name": "PPSh", "codes": ["ppsh"]},
+  {"name": "Springfield", "codes": ["springfield"]},
+  {"name": "Sten", "codes": ["sten"]},
+  {"name": "Thompson", "codes": ["thompson"]}
+ ],
+ "operators": [],
+ "camos": [],
+ "maps": []
+}
