@@ -28,7 +28,6 @@
   {"name": "Game Over", "codes": ["jeepride"]},
   {"name": "Heat", "codes": ["village_defend"]},
   {"name": "Hunted", "codes": ["hunted"]},
-  {"name": "Lobby", "codes": ["mp_vlobby_room"]},
   {"name": "Mile High Club", "codes": ["airplane"]},
   {"name": "No Fighting in the War Room", "codes": ["launchfacility_b"]},
   {"name": "One Shot, One Kill", "codes": ["sniperescape"]},

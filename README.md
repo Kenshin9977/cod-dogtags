@@ -19,13 +19,13 @@ Every name is in English and was read from the games' own files. No community li
 | Advanced Warfare | [aw](games/aw) | - | - | - | [48](games/aw/maps.md) |
 | Black Ops III | [bo3](games/bo3) | - | - | - | [69](games/bo3/maps.md) |
 | Infinite Warfare | [iw](games/iw) | - | - | - | [65](games/iw/maps.md) |
-| Modern Warfare Remastered | [mwr](games/mwr) | - | - | - | [41](games/mwr/maps.md) |
+| Modern Warfare Remastered | [mwr](games/mwr) | - | - | - | [40](games/mwr/maps.md) |
 | WWII | [ww2](games/ww2) | - | - | - | [50](games/ww2/maps.md) |
 | Black Ops 4 | [bo4](games/bo4) | - | - | - | [37](games/bo4/maps.md) |
-| Modern Warfare (2019) | [mw2019](games/mw2019) | - | [916](games/mw2019/operators.md) | - | [71](games/mw2019/maps.md) |
+| Modern Warfare (2019) | [mw2019](games/mw2019) | - | [916](games/mw2019/operators.md) | - | [88](games/mw2019/maps.md) |
 | Modern Warfare 2 Campaign Remastered | [mw2cr](games/mw2cr) | - | - | - | [18](games/mw2cr/maps.md) |
 | Black Ops Cold War | [coldwar](games/coldwar) | - | - | - | [40](games/coldwar/maps.md) |
-| Vanguard | [vanguard](games/vanguard) | - | [540](games/vanguard/operators.md) | - | [24](games/vanguard/maps.md) |
+| Vanguard | [vanguard](games/vanguard) | - | [540](games/vanguard/operators.md) | - | [32](games/vanguard/maps.md) |
 | Modern Warfare II (2022) | [mwii](games/mwii) | - | - | [347](games/mwii/camos.md) | [57](games/mwii/maps.md) |
 | Modern Warfare III (2023) | [mwiii](games/mwiii) | - | [812](games/mwiii/operators.md) | [1208](games/mwiii/camos.md) | [76](games/mwiii/maps.md) |
 | Black Ops 6 | [bo6](games/bo6) | - | [486](games/bo6/operators.md) | [1687](games/bo6/camos.md) | [49](games/bo6/maps.md) |
@@ -47,6 +47,9 @@ A count is a number of rows; a dash means I have none for that game (see [Known 
 - **Code names**: a part of the asset names, not a whole one. `pl_black_seal` is in the names of the models, images and
   materials of that skin. It matches whole words between underscores. Several codes in a row all belong to the name.
 - **Maps**: the code name is the map's zone file, without `.ff`.
+- **Skins in two games**: a game that carries over the skins of others has them in its folder too: Modern Warfare 4 those
+  of Black Ops 7, Black Ops 6 and Modern Warfare III, Modern Warfare (2019) those of Vanguard.
+- **Old rows**: a skin or a camo listed here may no longer be in the game's current files.
 
 ## For other tools
 
@@ -65,19 +68,14 @@ UTF-8, sorted by name, codes in lower case.
 
 ## Known gaps
 
-- **No weapons yet.**
-- **Black Ops Cold War**: its operators' skins have no name yet; I did not find what links them to their names.
-- **Black Ops 4, Black Ops III**: the specialists' outfits were not looked for.
-- **Modern Warfare II (2022)**: no operators, its current files do not hold their names. Two of its
-  camo names came out with a wrong letter: those are corrected, another one may be left.
-- **Modern Warfare 4**: its own skins have no operator beside them. It also holds skins of Black Ops 7, Black Ops 6 and
-  Modern Warfare III: those names come from these games.
-- **Modern Warfare (2019), Vanguard**: the skins come from the table Warzone used for both, so a Vanguard skin is in both
-  folders. Most of Modern Warfare's later skins and all of Cold War's have no name.
-- **Rows without an asset**: a table can name a skin or a camo that the current install no longer has.
-- **Maps left out**: my copies of some games are in French, and I did not find the English name of a few of their maps
-  in any game's files: Advanced Warfare 1, Modern Warfare (2019) 4.
-- **Campaigns**: no mission names for Black Ops 6, Black Ops 7 and Modern Warfare II.
+- **Weapons**: none yet.
+- **Black Ops Cold War**: its operators' skins are not in yet.
+- **Black Ops III**: its specialists' outfits are not in yet.
+- **Black Ops 4**: its specialists' outfits are not in yet.
+- **Modern Warfare II (2022)**: no operators; its current files do not hold their names.
+- **Modern Warfare (2019)**: some of its own skins have no name yet.
+- **Modern Warfare 4**: its own skins are named without their operator.
+- **Campaigns**: no mission names for Black Ops Cold War, Modern Warfare II (2022), Black Ops 6, Black Ops 7.
 - **Call of Duty, Call of Duty 2 and Call of Duty Online** are not here.
 
 ## How it is made

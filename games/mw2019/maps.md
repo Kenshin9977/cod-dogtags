@@ -1,6 +1,6 @@
 # Modern Warfare (2019): maps
 
-71 names. [All games](../../README.md)
+88 names. [All games](../../README.md)
 
 | Name in the game | Code names |
 |---|---|
@@ -17,14 +17,20 @@
 | Bazaar | `mp_m_fork` |
 | Broadcast | `mp_broadcast2` |
 | Caldera | `mp_wz_island` |
+| Caldera Archipelago Airbase | `mp_br_tut2` |
+| Captive | `captive` |
 | Cargo | `mp_m_cargo` |
 | Cheshire Park | `mp_garden` |
+| Clean House | `townhoused` |
 | Crash | `cp_sv_crash`, `mp_crash2` |
 | Docks | `mp_m_overunder` |
 | Downtown Verdansk | `cp_dwn_twn_2` |
 | Drainage | `mp_m_drainage` |
 | East Verdansk | `cp_landlord`, `cp_landlord_2` |
+| Embedded | `safehouse` |
 | Euphrates Bridge | `mp_euphrates` |
+| Fog of War | `proxywar` |
+| Going Dark | `estate` |
 | Grazna Raid | `cp_sv_raid`, `mp_raid` |
 | Gulag Showers | `mp_m_showers` |
 | Gun Course | `mp_t_gun_course` |
@@ -33,16 +39,22 @@
 | Hackney Yard | `mp_hackney_am` |
 | Hackney Yard (Night) | `mp_hackney_yard` |
 | Hardhat | `mp_hardhat` |
+| Highway of Death | `highway` |
 | Hill | `mp_m_hill` |
+| Hometown | `hometown` |
 | Hovec Sawmill | `cp_sv_village2`, `mp_village2` |
+| Hunting Party | `marines` |
+| Into the Furnace | `lab` |
 | Karst River Quarry | `mp_br_quarry`, `mp_quarry2` |
 | Khandor Hideout | `mp_hideout` |
 | Killhouse | `mp_killhouse` |
 | King | `mp_m_king` |
 | Krovnik Farmland | `mp_farms2_gw` |
+| Livestock | `mp_m_cornfield` |
 | Marksman Challenge | `mp_t_sn_reflex` |
 | Mialstor Tank Factory | `mp_malyshev` |
 | North Verdansk | `cp_smuggler` |
+| Old Comrades | `stpetersburg` |
 | Operation Bomb Squad | `cp_so_safehouse` |
 | Operation Brimstone | `cp_smuggler_2` |
 | Operation Disinform | `cp_so_embassy` |
@@ -51,10 +63,12 @@
 | Operation Pitch Black | `cp_so_estate` |
 | Operation Safeguard | `cp_so_highway` |
 | Petrov Oil Rig | `mp_oilrig` |
-| Piccadilly | `cp_piccadilly`, `mp_piccadilly` |
+| Piccadilly | `cp_piccadilly`, `mp_piccadilly`, `piccadilly` |
 | Pine | `mp_m_pine` |
 | Plunder Tutorial | `mp_bm_tut` |
 | Port of Verdansk | `mp_port2_gw` |
+| Promenade | `mp_promenade_gw` |
+| Proxy War | `safehouse_finale` |
 | Rammaza | `mp_spear` |
 | Rammaza (Night) | `mp_spear_pm` |
 | Rust | `mp_rust` |
@@ -68,7 +82,10 @@
 | Suldal Harbor | `mp_harbor` |
 | Talsik Backlot | `cp_sv_backlot`, `mp_backlot2` |
 | Tavorsk District | `mp_downtown_gw` |
+| The Embassy | `embassy` |
+| The Wolf's Den | `tunnels` |
 | Training Range | `mp_t_reflex` |
+| Trench | `mp_m_trench` |
 | Vacant | `mp_vacant` |
 | Verdansk International Airport | `mp_layover_gw` |
 | Verdansk Riverside | `mp_riverside_gw` |

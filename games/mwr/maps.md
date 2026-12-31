@@ -1,6 +1,6 @@
 # Modern Warfare Remastered: maps
 
-41 names. [All games](../../README.md)
+40 names. [All games](../../README.md)
 
 | Name in the game | Code names |
 |---|---|
@@ -26,7 +26,6 @@
 | Game Over | `jeepride` |
 | Heat | `village_defend` |
 | Hunted | `hunted` |
-| Lobby | `mp_vlobby_room` |
 | Mile High Club | `airplane` |
 | No Fighting in the War Room | `launchfacility_b` |
 | One Shot, One Kill | `sniperescape` |
