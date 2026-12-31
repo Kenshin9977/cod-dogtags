@@ -9,20 +9,20 @@ Every name is in English and was read from the games' own files. No community li
 
 | Game | Folder | Weapons | Operators and skins | Camos | Maps |
 |---|---|--:|--:|--:|--:|
-| Call of Duty 4: Modern Warfare | [cod4](games/cod4) | - | - | - | [27](games/cod4/maps.md) |
+| Call of Duty 4: Modern Warfare | [cod4](games/cod4) | - | - | - | [42](games/cod4/maps.md) |
 | World at War | [waw](games/waw) | - | - | - | [40](games/waw/maps.md) |
 | Modern Warfare 2 (2009) | [mw2](games/mw2) | - | - | - | [56](games/mw2/maps.md) |
-| Black Ops | [bo1](games/bo1) | - | - | - | [37](games/bo1/maps.md) |
-| Modern Warfare 3 (2011) | [mw3](games/mw3) | - | - | - | [29](games/mw3/maps.md) |
-| Black Ops II | [bo2](games/bo2) | - | - | - | [39](games/bo2/maps.md) |
+| Black Ops | [bo1](games/bo1) | - | - | - | [49](games/bo1/maps.md) |
+| Modern Warfare 3 (2011) | [mw3](games/mw3) | - | - | - | [61](games/mw3/maps.md) |
+| Black Ops II | [bo2](games/bo2) | - | - | - | [48](games/bo2/maps.md) |
 | Ghosts | [ghosts](games/ghosts) | - | - | - | [53](games/ghosts/maps.md) |
 | Advanced Warfare | [aw](games/aw) | - | - | - | [48](games/aw/maps.md) |
 | Black Ops III | [bo3](games/bo3) | - | - | - | [69](games/bo3/maps.md) |
-| Infinite Warfare | [iw](games/iw) | - | - | - | [46](games/iw/maps.md) |
-| Modern Warfare Remastered | [mwr](games/mwr) | - | - | - | [25](games/mwr/maps.md) |
-| WWII | [ww2](games/ww2) | - | - | - | [32](games/ww2/maps.md) |
+| Infinite Warfare | [iw](games/iw) | - | - | - | [65](games/iw/maps.md) |
+| Modern Warfare Remastered | [mwr](games/mwr) | - | - | - | [41](games/mwr/maps.md) |
+| WWII | [ww2](games/ww2) | - | - | - | [50](games/ww2/maps.md) |
 | Black Ops 4 | [bo4](games/bo4) | - | - | - | [37](games/bo4/maps.md) |
-| Modern Warfare (2019) | [mw2019](games/mw2019) | - | [916](games/mw2019/operators.md) | - | [70](games/mw2019/maps.md) |
+| Modern Warfare (2019) | [mw2019](games/mw2019) | - | [916](games/mw2019/operators.md) | - | [71](games/mw2019/maps.md) |
 | Modern Warfare 2 Campaign Remastered | [mw2cr](games/mw2cr) | - | - | - | [18](games/mw2cr/maps.md) |
 | Black Ops Cold War | [coldwar](games/coldwar) | - | - | - | [40](games/coldwar/maps.md) |
 | Vanguard | [vanguard](games/vanguard) | - | [540](games/vanguard/operators.md) | - | [24](games/vanguard/maps.md) |
@@ -75,8 +75,8 @@ UTF-8, sorted by name, codes in lower case.
 - **Modern Warfare (2019), Vanguard**: the skins come from the table Warzone used for both, so a Vanguard skin is in both
   folders. Most of Modern Warfare's later skins and all of Cold War's have no name.
 - **Rows without an asset**: a table can name a skin or a camo that the current install no longer has.
-- **Maps without an English name**: my copies of some games are in French. I leave out the maps whose English name I
-  did not find in any game's files, most of them missions: Call of Duty 4: Modern Warfare 15, Black Ops 13, Modern Warfare 3 (2011) 43, Black Ops II 14, Advanced Warfare 1, Infinite Warfare 16, Modern Warfare Remastered 16, WWII 21, Modern Warfare (2019) 5.
+- **Maps left out**: my copies of some games are in French, and I did not find the English name of a few of their maps
+  in any game's files: Advanced Warfare 1, Modern Warfare (2019) 4.
 - **Campaigns**: no mission names for Black Ops 6, Black Ops 7 and Modern Warfare II.
 - **Call of Duty, Call of Duty 2 and Call of Duty Online** are not here.
 

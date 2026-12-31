@@ -989,6 +989,7 @@
   {"name": "Tavorsk District", "codes": ["mp_downtown_gw"]},
   {"name": "Training Range", "codes": ["mp_t_reflex"]},
   {"name": "Vacant", "codes": ["mp_vacant"]},
+  {"name": "Verdansk International Airport", "codes": ["mp_layover_gw"]},
   {"name": "Verdansk Riverside", "codes": ["mp_riverside_gw"]},
   {"name": "Verdansk Stadium", "codes": ["mp_m_stadium"]},
   {"name": "West Verdansk", "codes": ["cp_arms_dealer", "cp_armsdealer_2"]},

@@ -1,6 +1,6 @@
 # Modern Warfare (2019): maps
 
-70 names. [All games](../../README.md)
+71 names. [All games](../../README.md)
 
 | Name in the game | Code names |
 |---|---|
@@ -70,6 +70,7 @@
 | Tavorsk District | `mp_downtown_gw` |
 | Training Range | `mp_t_reflex` |
 | Vacant | `mp_vacant` |
+| Verdansk International Airport | `mp_layover_gw` |
 | Verdansk Riverside | `mp_riverside_gw` |
 | Verdansk Stadium | `mp_m_stadium` |
 | West Verdansk | `cp_arms_dealer`, `cp_armsdealer_2` |
