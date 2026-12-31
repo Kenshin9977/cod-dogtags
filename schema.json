@@ -1,0 +1,110 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "names.json",
+ "type": "object",
+ "additionalProperties": false,
+ "required": [
+  "schema",
+  "game",
+  "title",
+  "operators",
+  "camos",
+  "maps"
+ ],
+ "properties": {
+  "schema": {
+   "const": 1,
+   "description": "Raised when a field changes its meaning or goes"
+  },
+  "game": {
+   "type": "string",
+   "description": "The game's short id, its folder's name"
+  },
+  "title": {
+   "type": "string"
+  },
+  "operators": {
+   "type": "array",
+   "description": "Operators and their skins: a skin is written \"Skin (Operator)\" when its operator is known",
+   "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+     "name",
+     "codes"
+    ],
+    "properties": {
+     "name": {
+      "type": "string",
+      "description": "The name shown in the game"
+     },
+     "codes": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+       "type": "string"
+      },
+      "description": "Lower-case code names: whole words, between underscores, of the names of its assets or zones"
+     }
+    }
+   }
+  },
+  "camos": {
+   "type": "array",
+   "description": "Weapon camos",
+   "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+     "name",
+     "codes"
+    ],
+    "properties": {
+     "name": {
+      "type": "string",
+      "description": "The name shown in the game"
+     },
+     "codes": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+       "type": "string"
+      },
+      "description": "Lower-case code names: whole words, between underscores, of the names of its assets or zones"
+     }
+    }
+   }
+  },
+  "maps": {
+   "type": "array",
+   "description": "Maps and missions",
+   "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+     "name",
+     "codes",
+     "language"
+    ],
+    "properties": {
+     "name": {
+      "type": "string",
+      "description": "The name shown in the game"
+     },
+     "codes": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+       "type": "string"
+      },
+      "description": "Lower-case code names: whole words, between underscores, of the names of its assets or zones"
+     },
+     "language": {
+      "type": "string",
+      "description": "The language of the strings the name was read from (ISO 639-1; und: not known)"
+     }
+    }
+   }
+  }
+ }
+}

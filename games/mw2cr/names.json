@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "game": "mw2cr",
+ "title": "Modern Warfare 2 Campaign Remastered",
+ "operators": [],
+ "camos": [],
+ "maps": [
+  {"name": "Comme au bon vieux temps", "codes": ["af_caves"], "language": "fr"},
+  {"name": "Confrontation", "codes": ["favela"], "language": "fr"},
+  {"name": "Derniers détails", "codes": ["estate"], "language": "fr"},
+  {"name": "Deuxième soleil", "codes": ["dcemp"], "language": "fr"},
+  {"name": "Exode", "codes": ["arcadia"], "language": "fr"},
+  {"name": "Imprévu", "codes": ["contingency"], "language": "fr"},
+  {"name": "L'ennemi de mon ennemi...", "codes": ["boneyard"], "language": "fr"},
+  {"name": "La seule journée paisible, c'était hier...", "codes": ["oilrig"], "language": "fr"},
+  {"name": "Le goulag", "codes": ["gulag"], "language": "fr"},
+  {"name": "Pas de Russe", "codes": ["airport"], "language": "fr"},
+  {"name": "Périlleuse escalade", "codes": ["cliffhanger"], "language": "fr"},
+  {"name": "S.S.D.D.", "codes": ["trainer"], "language": "fr"},
+  {"name": "Sans contrainte", "codes": ["dcburning"], "language": "fr"},
+  {"name": "Travail d'équipe", "codes": ["roadkill"], "language": "fr"},
+  {"name": "Un nid de frelons", "codes": ["favela_escape"], "language": "fr"},
+  {"name": "Whiskey Hotel", "codes": ["dc_whitehouse"], "language": "fr"},
+  {"name": "Wolverines !", "codes": ["invasion"], "language": "fr"},
+  {"name": "Échec et mat", "codes": ["af_chase", "ending"], "language": "fr"}
+ ]
+}
